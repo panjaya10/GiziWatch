@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    gender_button_text_selector.xml
+
+    Definisi warna teks tombol.
+    - Ketika tombol dipilih (state_selected=true), warna teksnya putih.
+    - Ketika tombol tidak dipilih, warna teksnya hitam.
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true" android:color="@color/white" />
+    <item android:color="@color/black" />
+</selector>

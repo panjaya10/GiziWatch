@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="nav_beranda" type="id" />
+    <item name="nav_riwayat" type="id" />
+    <item name="nav_notifikasi" type="id" />
+    <item name="nav_profil" type="id" />
+</resources>

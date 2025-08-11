@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Info -->
+    <string name="app_name">GiziWatch</string>
+    <string name="splash_image_description">Ilustrasi untuk layar pembuka</string>
+    <string name="splash_subtitle">Pantau Gizi, Cegah Stunting</string>
+
+    <!-- Login Page -->
+    <string name="login_baby_illustration">Ilustrasi bayi untuk halaman login</string>
+    <string name="login_welcome_title">Selamat Datang di GiziWatch</string>
+    <string name="login_email_hint">Email</string>
+    <string name="login_password_hint">Password</string>
+    <string name="login_button_text">Masuk</string>
+    <string name="login_register_prompt">Belum punya akun?</string>
+    <string name="login_register_link">Daftar di sini</string>
+    <string name="login_email_empty_error">Email dan password tidak boleh kosong.</string>
+    <string name="login_success">Login berhasil!</string>
+    <string name="login_register_navigate">Menuju halaman pendaftaran</string>
+
+    <!-- Child Data Input Page -->
+    <string name="child_data_title">Child Data</string>
+    <string name="child_name_label">Child\'s Name</string>
+    <string name="child_name_hint">Enter name</string>
+    <string name="birthdate_label">Birthdate</string>
+    <string name="birthdate_hint">Select date</string>
+    <string name="weight_label">Weight (kg)</string>
+    <string name="weight_hint">Enter weight</string>
+    <string name="height_label">Height (cm)</string>
+    <string name="height_hint">Enter height</string>
+    <string name="gender_male">Male</string>
+    <string name="gender_female">Female</string>
+    <string name="submit_button_text">Submit</string>
+    <string name="input_data_empty_error">Mohon lengkapi semua data.</string>
+    <string name="input_data_success">Data anak berhasil disimpan!</string>
+    <string name="child_illustration">Ilustrasi anak dan boneka</string>
+
+    <!-- Child Data Output Page -->
+    <string name="output_data_title">Hasil</string>
+    <string name="growth_chart_title">Grafik Pertumbuhan</string>
+    <string name="growth_chart_placeholder">Placeholder untuk grafik pertumbuhan</string>
+    <string name="status_gizi_title">Status Gizi</string>
+    <string name="status_icon_description">Ikon status gizi</string>
+    <string name="status_gizi_label">Status Gizi</string>
+    <string name="status_gizi_result_normal">Normal</string>
+    <string name="status_gizi_note_good">Baik</string>
+    <string name="saran_title">Saran</string>
+    <string name="saran_text">Pertahankan pola makan sehat anak Anda. Pastikan asupan gizi seimbang dan rutin periksa ke dokter anak.</string>
+
+    <!-- Growth Chart Page -->
+    <string name="growth_chart_page_title">Grafik Pertumbuhan</string>
+    <string name="growth_chart_child_title">Grafik Pertumbuhan Anak</string>
+    <string name="growth_chart_body_weight_title">Tinggi Badan dan Berat Badan</string>
+    <string name="growth_chart_body_weight_text">Tinggi: 95 cm, Berat: 15 kg</string>
+    <string name="growth_chart_info_text">2023 +5%%</string>
+
+    <!-- Notification Page -->
+    <string name="notification_title">Notifikasi</string>
+    <string name="jadwal_posyandu_title">Jadwal Posyandu</string>
+    <string name="notification_item_title">Jadwal Posyandu</string>
+    <string name="notification_lihat_detail_button">Lihat Detail</string>
+    <string name="notification_illustration_description">Ilustrasi untuk notifikasi</string>
+
+    <!-- Profile Page -->
+    <string name="profile_title">Profil</string>
+    <string name="profile_name_placeholder">Anya Putri</string>
+    <string name="profile_email_placeholder">anya.putri@email.com</string>
+    <string name="account_settings_title">Pengaturan Akun</string>
+    <string name="ubah_profil_option">Ubah Profil</string>
+    <string name="ubah_kata_sandi_option">Ubah Kata Sandi</string>
+    <string name="notifications_option">Notifikasi</string>
+    <string name="language_option">Bahasa</string>
+    <string name="logout_button_text">Keluar</string>
+    <string name="ubah_profil_icon">Ikon ubah profil</string>
+    <string name="arrow_right_icon">Ikon panah kanan</string>
+    <string name="ubah_kata_sandi_icon">Ikon ubah kata sandi</string>
+    <string name="notifikasi_icon">Ikon notifikasi</string>
+    <string name="bahasa_icon">Ikon bahasa</string>
+    <string name="profil_placeholder">Placeholder foto profil</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_beranda">Beranda</string>
+    <string name="nav_riwayat">Riwayat</string>
+    <string name="nav_notifikasi">Notifikasi</string>
+    <string name="nav_profil">Profil</string>
+
+    <!-- String baru untuk ProfilActivity -->
+    <string name="nav_ubah_profil_toast">Menuju halaman Ubah Profil</string>
+    <string name="nav_ubah_kata_sandi_toast">Menuju halaman Ubah Kata Sandi</string>
+    <string name="nav_bahasa_toast">Menuju halaman Pengaturan Bahasa</string>
+    <string name="logout_success_toast">Anda berhasil keluar.</string>
+</resources>

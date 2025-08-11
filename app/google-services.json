@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "189546139414",
+    "project_id": "giziwatch-ec473",
+    "storage_bucket": "giziwatch-ec473.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:189546139414:android:637751a13b091e08cdca37",
+        "android_client_info": {
+          "package_name": "com.example.giziwatch"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDiKoWcSqz5lGzoJo54CJDDMRMN0YoiC2U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

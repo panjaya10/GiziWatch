@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!-- Warna utama -->
+<color name="black">#FF000000</color>
+<color name="white">#FFFFFFFF</color>
+<color name="green_primary">#4CAF50</color>
+<color name="green_light">#E8F5E9</color>
+<color name="red_error">#FF4444</color>
+<!-- Warna teks dan latar belakang -->
+<color name="text_dark">#333333</color>
+<color name="text_light">#808080</color>
+<color name="background_light">#F8F8F8</color>
+<color name="background_card">#DCE7DCD1</color>
+
+    <color name="text_light_contrast">#616161</color>
+    <color name="green_primary_contrast">#2E7D32</color>
+</resources>

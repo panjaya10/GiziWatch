@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ikon untuk "Bahasa" -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorControlNormal">
+    <path
+        android:fillColor="@android:color/black"
+        android:pathData="M12.87,15.07l-2.54,-2.51l0.42,-0.42l-1.63,-1.63l-0.42,0.42l-2.54,-2.51L3,12l4,4l-1.5,1.5L5.5,19l3,-3l1.5,1.5l1.87,-1.87zM17,14c-1.33,0 -2.56,0.61 -3.38,1.59L11.5,13.5c-0.19,-0.19 -0.4,-0.37 -0.62,-0.55L14,9L12,7L6,13V12L12.5,6.5L14,8L19,3L21,5L17,9L22,14L19,17L17,14z" />
+</vector>
